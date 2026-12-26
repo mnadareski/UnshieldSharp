@@ -119,7 +119,7 @@ for FRAMEWORK in "${FRAMEWORKS[@]}"; do
             fi
         fi
 
-            # Only include Debug if set
+        # Only include Debug if set
         if [ $INCLUDE_DEBUG = true ]; then
             dotnet publish UnshieldSharp/UnshieldSharp.csproj -f $FRAMEWORK -r $RUNTIME -c Debug --version-suffix $COMMIT
         fi
